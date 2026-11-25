@@ -1,0 +1,9 @@
+2026-10-31 15:18:05,156 - INFO - Processing order ORD101
+2026-10-31 15:18:05,156 - DEBUG - Validating order amount for order ORD101
+2026-10-31 15:18:05,156 - INFO - Order ORD101 processed successfully
+2026-10-31 15:18:05,156 - INFO - Processing order ORD102
+2026-10-31 15:18:05,156 - WARNING - Order ORD102 has a low order amount: 50
+2026-10-31 15:18:05,156 - DEBUG - Validating order amount for order ORD102
+2026-10-31 15:18:05,156 - INFO - Order ORD102 processed successfully
+2026-10-31 15:18:05,156 - INFO - Processing order ORD103
+2026-10-31 15:18:05,156 - ERROR - Order ORD103 has an invalid amount: -10
