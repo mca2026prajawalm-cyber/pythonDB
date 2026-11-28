@@ -1,0 +1,147 @@
+[
+    {
+        "order_id": "ORD-4B2CDDDD",
+        "customer_name": "Prajwal",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 2
+            }
+        ],
+        "status": "pending",
+        "created_at": "2026-11-12T09:54:49.735991+00:00",
+        "bill": {
+            "items": [
+                {
+                    "item_id": "M001",
+                    "name": "Veg Burger",
+                    "quantity": 2,
+                    "unit_price": "120.00",
+                    "line_total": "240.00"
+                }
+            ],
+            "subtotal": "240.00",
+            "tax_rate": "5%",
+            "tax": "12.00",
+            "discount_rate": "10% if subtotal >= 500",
+            "discount": "0.00",
+            "total": "252.00"
+        }
+    },
+    {
+        "order_id": "ORD-010AA48F",
+        "customer_name": "Prajwal",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 2
+            }
+        ],
+        "status": "preparing",
+        "created_at": "2026-11-12T10:02:50.032096+00:00",
+        "bill": {
+            "items": [
+                {
+                    "item_id": "M001",
+                    "name": "Veg Burger",
+                    "quantity": 2,
+                    "unit_price": "120.00",
+                    "line_total": "240.00"
+                }
+            ],
+            "subtotal": "240.00",
+            "tax_rate": "5%",
+            "tax": "12.00",
+            "discount_rate": "10% if subtotal >= 500",
+            "discount": "0.00",
+            "total": "252.00"
+        }
+    },
+    {
+        "order_id": "ORD-D0A859D6",
+        "customer_name": "Test Customer",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 2
+            }
+        ],
+        "status": "preparing",
+        "created_at": "2026-11-12T10:27:12.259010+00:00",
+        "bill": {
+            "items": [
+                {
+                    "item_id": "M001",
+                    "name": "Veg Burger",
+                    "quantity": 2,
+                    "unit_price": "120.00",
+                    "line_total": "240.00"
+                }
+            ],
+            "subtotal": "240.00",
+            "tax_rate": "5%",
+            "tax": "12.00",
+            "discount_rate": "10% if subtotal >= 500",
+            "discount": "0.00",
+            "total": "252.00"
+        }
+    },
+    {
+        "order_id": "ORD-7407F80A",
+        "customer_name": "Test Customer",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 2
+            }
+        ],
+        "status": "preparing",
+        "created_at": "2026-11-12T10:33:09.089270+00:00",
+        "bill": {
+            "items": [
+                {
+                    "item_id": "M001",
+                    "name": "Veg Burger",
+                    "quantity": 2,
+                    "unit_price": "120.00",
+                    "line_total": "240.00"
+                }
+            ],
+            "subtotal": "240.00",
+            "tax_rate": "5%",
+            "tax": "12.00",
+            "discount_rate": "10% if subtotal >= 500",
+            "discount": "0.00",
+            "total": "252.00"
+        }
+    },
+    {
+        "order_id": "ORD-06AB1ED7",
+        "customer_name": "Demo Customer",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 2
+            }
+        ],
+        "status": "preparing",
+        "created_at": "2026-11-12T10:48:29.053495+00:00",
+        "bill": {
+            "items": [
+                {
+                    "item_id": "M001",
+                    "name": "Veg Burger",
+                    "quantity": 2,
+                    "unit_price": "120.00",
+                    "line_total": "240.00"
+                }
+            ],
+            "subtotal": "240.00",
+            "tax_rate": "5%",
+            "tax": "12.00",
+            "discount_rate": "10% if subtotal >= 500",
+            "discount": "0.00",
+            "total": "252.00"
+        }
+    }
+]
